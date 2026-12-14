@@ -1,5 +1,4 @@
 'use strict';
-const pupilName=PupilProfile.read();
 let completedDate='';
 function prepareCertificate(){
   if(!finished)return;

@@ -1,4 +1,4 @@
-# Matematický test 1 – verze 14
+# Matematický test 1 – verze 15
 
 Samostatná verze vycházející z testu 1 verze 7 a tréninku testu 2 verze 2.
 Otevření: index.html. Bez sestavení a bez serverového zpracování odpovědí.
@@ -24,3 +24,5 @@ Verze 12: odstraněny drobné úvodní nadpisy v radách, hlavní nadpisy sjedno
 Verze 13: v šestém kroku rad je horní šneček vedle nadpisu a dolní vedle kreslicí sítě. Dostatečné mezery, původní velikost sítě a responzivní skládání pod sebe na užších obrazovkách.
 
 Verze 14: nové průhledné SVG ilustrace zvířat v osmém kroku rad. Větší mezera mezi zadáním A a B v úloze 9.
+
+Verze 15: nepovinné jméno se zadává až při tisku certifikátu nebo přehledu odpovědí. Pamatuje se pouze v právě otevřené stránce testu.

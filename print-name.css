@@ -1,0 +1,17 @@
+#print-name-dialog {
+  box-sizing: border-box;
+  width: min(30rem, calc(100% - 2rem));
+}
+#print-name-dialog h2 { margin-top: 0; }
+#print-name-dialog label { display: block; font-weight: bold; }
+#print-name-dialog input {
+  box-sizing: border-box;
+  width: 100%;
+  margin: .5rem 0 1.25rem;
+  padding: .65rem .8rem;
+  border: 2px solid #80b7da;
+  border-radius: .6rem;
+  font: inherit;
+}
+#print-name-dialog .row { flex-wrap: wrap; }
+@media print { #print-name-dialog { display: none; } }
